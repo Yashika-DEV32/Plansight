@@ -1,0 +1,8 @@
+model_output/
+data/
+data/*
+data/**
+labelme/**
+Ridhima/
+rcnn/
+D:\Ridhima\AI-POC Azure\aipoc-new\requirements_old.txt
